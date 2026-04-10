@@ -1,159 +1,106 @@
-# Tab Mixer
+# Tab Mute Mixer
 
-![Tab Mixer hero](./assets/hero-banner.svg)
+[![Stars](https://img.shields.io/github/stars/icoe44/tab-mute-mixer?style=flat-square)](https://github.com/icoe44/tab-mute-mixer/stargazers)
+[![Forks](https://img.shields.io/github/forks/icoe44/tab-mute-mixer?style=flat-square)](https://github.com/icoe44/tab-mute-mixer/network/members)
+[![Issues](https://img.shields.io/github/issues/icoe44/tab-mute-mixer?style=flat-square)](https://github.com/icoe44/tab-mute-mixer/issues)
+[![License](https://img.shields.io/github/license/icoe44/tab-mute-mixer?style=flat-square)](./LICENSE)
 
-**Tab Mixer** is a Chrome / Edge extension prototype for fast, precise per-tab audio control.
+English | [简体中文](./README.zh-CN.md)
 
-**Tab Mixer** 是一个面向 Chrome / Edge 的浏览器插件原型，专门解决“标签页声音不好管”的问题：一键静音、单标签页独立音量、快速找到正在出声的页面。
+![Tab Mute Mixer hero](./assets/hero-banner.svg)
 
-## Highlights | 亮点
+Tab Mute Mixer is a Chrome / Edge extension prototype for fast, practical tab mute and per-tab volume control.
 
-![Tab Mixer popup overview](./assets/popup-overview.svg)
+It is built for a very common browser problem:
 
-### English
+- one tab suddenly gets loud
+- one music tab needs to stay quieter than the others
+- one meeting tab must remain audible while the rest should be reduced
 
-- Mute or unmute the current tab immediately
-- Adjust volume for a single tab without touching system audio
+Native browser mute is too binary for this. Tab Mute Mixer turns that into a compact audio utility directly inside the browser.
+
+## Highlights
+
+![Tab Mute Mixer popup overview](./assets/popup-overview.svg)
+
+- Mute or unmute the current tab instantly
+- Adjust a single tab's volume from `0%` to `200%`
 - Surface tabs that are currently playing audio
-- Save a default volume per site
+- Remember volume preferences per site
 - Use keyboard shortcuts for fast control
 
-### 中文
+## Why This Project
 
-- 一键静音 / 恢复当前标签页
-- 单独调节某个标签页音量，不影响系统整体音量
-- 快速列出当前正在发声的标签页
-- 记住网站默认音量
-- 支持快捷键快速控制
+Browser audio control is still surprisingly awkward in real use.
 
-## Why It Exists | 为什么要做它
+If a page starts blasting sound, the usual response is either hunting for the noisy tab or diving into the system mixer. Both are slower than they should be. This project is meant to make tab audio control feel like a first-class browser action:
 
-### English
+- immediate for interruptions
+- precise for volume tuning
+- clear when multiple tabs are active
 
-Browser audio is still awkward in daily use.
+## Core Experience
 
-If a video suddenly starts blasting, if a music tab is too loud, or if a meeting tab needs to stay audible while everything else gets quieter, the default browser controls are not enough. Native tab mute is binary, and the system volume mixer is too far away from the actual browsing workflow.
+![Tab Mute Mixer workflow](./assets/workflow.svg)
 
-Tab Mixer is designed as a compact audio utility inside the browser:
+### Current tab first
 
-- fast enough for interruptions
-- precise enough for real use
-- clear enough that you always know which tab is making sound
+The popup always prioritizes the active tab. The hero card shows the mute state, live volume, presets, and quick site memory in one place.
 
-### 中文
+### Active audio surfaces automatically
 
-浏览器里的声音控制，日常其实一直都不顺手。
+Tabs that are currently making sound appear below the hero card so users can identify and control them quickly.
 
-网页突然放视频、某个音乐站太吵、开会标签页要保留声音但别的页面要压低，这些都很常见。浏览器原生只能做“静音 / 不静音”，系统音量混音器又离实际使用场景太远。
+### Utility-style UI
 
-Tab Mixer 想做的是一个真正贴近浏览习惯的声音工具：
+The interface is intentionally shaped like a compact audio console rather than a browser settings form:
 
-- 碰到突发噪音时，足够快
-- 需要细调音量时，足够准
-- 多标签页并行时，足够清楚
+- dark utility surface
+- rounded tactile controls
+- direct state feedback
+- dense but readable layout
 
-## Core Experience | 核心体验
+## Features
 
-![Tab Mixer workflow](./assets/workflow.svg)
-
-### 1. Current Tab First | 先控制当前标签页
-
-### English
-
-The popup always prioritizes the active tab. The main card gives you the mute state, live volume, presets, and quick site memory in one place.
-
-### 中文
-
-面板始终优先展示当前标签页。主卡片里直接给出静音状态、实时音量、预设值，以及“记住此网站音量”的快速开关。
-
-### 2. Sounding Tabs Surface Automatically | 自动浮出正在发声的标签页
-
-### English
-
-Tabs that are currently audible are listed below the hero card so users can immediately find and control the source of sound.
-
-### 中文
-
-所有正在发声的标签页会自动出现在下方列表里，用户不需要自己在一堆标签中猜到底是谁在响。
-
-### 3. Utility-Style UI | 工具感界面
-
-### English
-
-The UI intentionally feels more like a desktop audio console than a browser settings sheet: dark surface, tight layout, direct actions, and strong state feedback.
-
-### 中文
-
-界面不是浏览器设置页那种表单风格，而是更像一个小型音频控制台：深色、紧凑、信息密度高、反馈直接。
-
-## Features | 功能
-
-### Shipping in this prototype | 当前原型已包含
+### Available in this prototype
 
 - Current-tab mute toggle
-- Per-tab volume slider from `0%` to `200%`
+- Per-tab volume slider
 - Audible tab list
-- Site-level remembered volume
+- Per-site remembered volume
 - Keyboard shortcuts:
   - `Alt + Shift + M` toggle mute
   - `Alt + Shift + Up` volume up
   - `Alt + Shift + Down` volume down
 
-### Planned next | 下一步适合继续做的
+### Good next steps
 
 - Toolbar wheel volume adjustment
-- Release-control mode to restore native browser audio routing
-- Better badges and tab state sync
-- Optional quick presets for meetings / music / video
+- Release-control mode to restore native browser routing
+- Better badge and state sync
+- Quick presets for meetings, music, and video
 
-## Technical Direction | 技术方案
+## Technical Direction
 
-### English
-
-This prototype uses Chrome extension APIs to route tab audio through an extension-managed audio graph:
+This prototype routes tab audio through an extension-managed audio graph using:
 
 - `chrome.tabCapture`
 - `offscreen document`
 - `AudioContext`
 - `GainNode`
 
-Once a tab is under Tab Mixer control, the original tab audio is muted and replayed through the extension so the volume can be adjusted independently.
+Once a tab is under Tab Mute Mixer control, the original tab audio is muted and replayed through the extension so the tab can have an independent volume level.
 
-### 中文
+## Screens and Assets
 
-这个原型的核心方案是把标签页音频接管到插件自己的音频链路里，再做独立增益控制，主要用到：
+- Hero banner: [assets/hero-banner.svg](./assets/hero-banner.svg)
+- Popup overview: [assets/popup-overview.svg](./assets/popup-overview.svg)
+- Workflow graphic: [assets/workflow.svg](./assets/workflow.svg)
 
-- `chrome.tabCapture`
-- `offscreen document`
-- `AudioContext`
-- `GainNode`
-
-当某个标签页被 Tab Mixer 接管后，浏览器原始音频会被静音，声音改由插件内部重新播放，这样才能实现真正的“单标签页独立音量”。
-
-## UI Direction | 视觉方向
-
-### English
-
-The visual language follows a dark utility aesthetic inspired by high-density desktop tools and modern audio products:
-
-- compact layout
-- rounded tactile controls
-- strong emphasis on volume states
-- minimal but expressive color accents
-
-### 中文
-
-视觉上采用偏“效率工具 + 音频产品”的方向：
-
-- 紧凑布局
-- 圆角、偏触感的控件
-- 强调音量状态
-- 用少量强调色表达状态变化
-
-## Project Structure | 项目结构
+## Project Structure
 
 ```text
-tab-mixer-extension/
+tab-mute-mixer/
 ├─ assets/
 ├─ manifest.json
 ├─ background.js
@@ -161,31 +108,32 @@ tab-mixer-extension/
 ├─ offscreen.js
 ├─ popup.html
 ├─ popup.css
-└─ popup.js
+├─ popup.js
+├─ README.md
+├─ README.zh-CN.md
+├─ LICENSE
+└─ CONTRIBUTING.md
 ```
 
-## Local Setup | 本地加载
-
-### English
+## Local Setup
 
 1. Open `chrome://extensions/` or `edge://extensions/`
 2. Turn on Developer mode
 3. Click `Load unpacked`
-4. Select the `tab-mixer-extension` folder
+4. Select this project folder
 
-### 中文
+## Status
 
-1. 打开 `chrome://extensions/` 或 `edge://extensions/`
-2. 打开“开发者模式”
-3. 点击“加载已解压的扩展程序”
-4. 选择 `tab-mixer-extension` 目录
+This is a serious MVP prototype. The architecture and interaction model are already in place, but the browser-side capture flow still needs broader real-world validation across sites and edge cases.
 
-## Status | 当前状态
+## Contributing
 
-### English
+Issues and pull requests are welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
-This is a serious MVP prototype: the architecture and interaction model are in place, but the browser-side capture flow still needs broader real-world validation across sites and edge cases.
+## License
 
-### 中文
+MIT. See [LICENSE](./LICENSE).
 
-这已经是一版认真可用的 MVP 原型：架构和核心交互都已经跑起来了，但浏览器侧的音频接管流程还需要在更多真实网站和边界场景里继续验证。
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=icoe44/tab-mute-mixer&type=Date)](https://www.star-history.com/#icoe44/tab-mute-mixer&Date)

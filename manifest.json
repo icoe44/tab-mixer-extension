@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Tab Mixer",
-  "description": "Mute tabs fast and control per-tab volume from a compact audio mixer.",
-  "version": "0.1.0",
+  "name": "Tab Mute Mixer",
+  "description": "Mute tabs fast and control per-tab volume from a compact browser audio mixer.",
+  "version": "0.1.1",
   "permissions": [
     "tabs",
     "storage",
@@ -16,7 +16,7 @@
     "service_worker": "background.js"
   },
   "action": {
-    "default_title": "Tab Mixer",
+    "default_title": "Tab Mute Mixer",
     "default_popup": "popup.html"
   },
   "commands": {
