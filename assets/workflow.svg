@@ -1,0 +1,31 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" rx="32" fill="#0B0D10"/>
+  <text fill="#1ED760" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0.18em"><tspan x="84" y="88.27">WORKFLOW</tspan></text>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="48" font-weight="700"><tspan x="84" y="152.152">Three steps to calm browser audio</tspan></text>
+  <rect x="84" y="220" width="330" height="388" rx="28" fill="#151A1F" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="474" y="220" width="330" height="388" rx="28" fill="#151A1F" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="864" y="220" width="330" height="388" rx="28" fill="#151A1F" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="249" cy="290" r="34" fill="#1ED760"/>
+  <text fill="#08110B" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="28" font-weight="700"><tspan x="239" y="300.09">1</tspan></text>
+  <circle cx="639" cy="290" r="34" fill="#FFB84D"/>
+  <text fill="#121314" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="28" font-weight="700"><tspan x="629" y="300.09">2</tspan></text>
+  <circle cx="1029" cy="290" r="34" fill="#FF5C57"/>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="28" font-weight="700"><tspan x="1019" y="300.09">3</tspan></text>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="28" font-weight="700"><tspan x="136" y="364.18">Open the mixer</tspan></text>
+  <text fill="#A7B0BA" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="20" font-weight="400"><tspan x="136" y="408.27">Jump into the popup and</tspan><tspan x="136" y="436.27">see the active tab first.</tspan></text>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="28" font-weight="700"><tspan x="526" y="364.18">Tune the tab</tspan></text>
+  <text fill="#A7B0BA" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="20" font-weight="400"><tspan x="526" y="408.27">Mute it, lower it, or boost it</tspan><tspan x="526" y="436.27">with a dedicated slider.</tspan></text>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="28" font-weight="700"><tspan x="916" y="364.18">Find everything else</tspan></text>
+  <text fill="#A7B0BA" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="20" font-weight="400"><tspan x="916" y="408.27">Active audio tabs surface</tspan><tspan x="916" y="436.27">below for quick cleanup.</tspan></text>
+  <path d="M414 415H454" stroke="rgba(255,255,255,0.16)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M804 415H844" stroke="rgba(255,255,255,0.16)" stroke-width="6" stroke-linecap="round"/>
+  <rect x="144" y="492" width="210" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <rect x="144" y="532" width="144" height="14" rx="7" fill="#1ED760"/>
+  <circle cx="292" cy="539" r="12" fill="white"/>
+  <rect x="534" y="492" width="210" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <rect x="534" y="492" width="132" height="16" rx="8" fill="#FFB84D"/>
+  <circle cx="670" cy="500" r="12" fill="white"/>
+  <rect x="924" y="492" width="210" height="52" rx="16" fill="rgba(255,255,255,0.03)"/>
+  <circle cx="955" cy="518" r="10" fill="#1ED760"/>
+  <text fill="#A7B0BA" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="18" font-weight="400"><tspan x="976" y="524.27">2 tabs playing</tspan></text>
+</svg>

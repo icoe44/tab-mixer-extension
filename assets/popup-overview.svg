@@ -1,0 +1,46 @@
+<svg width="1280" height="960" viewBox="0 0 1280 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="960" rx="40" fill="#0B0D10"/>
+  <rect x="84" y="84" width="1112" height="792" rx="32" fill="#101418" stroke="rgba(255,255,255,0.08)"/>
+  <text fill="#1ED760" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0.18em"><tspan x="136" y="154.27">TAB MIXER</tspan></text>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="42" font-weight="700"><tspan x="136" y="212.707">Per-tab audio control</tspan></text>
+  <rect x="1013" y="121" width="131" height="42" rx="21" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <text fill="#A7B0BA" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="15" font-weight="400"><tspan x="1045" y="147.453">2 tabs active</tspan></text>
+  <rect x="136" y="254" width="1008" height="284" rx="30" fill="#171C20" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="174" y="292" width="54" height="54" rx="16" fill="#11161A" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="201" cy="319" r="15" fill="#1ED760"/>
+  <path d="M194 319L201 312V326L194 319Z" fill="#08110B"/>
+  <path d="M205.5 314.5C208.1 316.833 208.1 321.167 205.5 323.5" stroke="#08110B" stroke-width="3" stroke-linecap="round"/>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="28" font-weight="700"><tspan x="248" y="315.188">YouTube Music</tspan></text>
+  <text fill="#A7B0BA" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="18" font-weight="400"><tspan x="248" y="341.816">music.youtube.com</tspan></text>
+  <rect x="930" y="286" width="176" height="80" rx="24" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.12)"/>
+  <text fill="#A7B0BA" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="16" font-weight="400"><tspan x="985" y="316.09">Current tab</tspan></text>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="30" font-weight="700"><tspan x="984" y="348.645">Mute</tspan></text>
+  <text fill="#A7B0BA" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="18" font-weight="400"><tspan x="174" y="402.453">Volume</tspan></text>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="60" font-weight="700"><tspan x="174" y="472.852">72%</tspan></text>
+  <rect x="960" y="402" width="126" height="40" rx="20" fill="rgba(255,255,255,0.04)"/>
+  <circle cx="987" cy="422" r="6" fill="#1ED760"/>
+  <text fill="#A7B0BA" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="16" font-weight="400"><tspan x="1002" y="427.453">Playing</tspan></text>
+  <rect x="174" y="492" width="764" height="20" rx="10" fill="rgba(255,255,255,0.08)"/>
+  <rect x="174" y="492" width="512" height="20" rx="10" fill="#1ED760"/>
+  <circle cx="689" cy="502" r="16" fill="white"/>
+  <rect x="174" y="561" width="86" height="42" rx="21" fill="rgba(30,215,96,0.15)" stroke="rgba(30,215,96,0.34)"/>
+  <rect x="274" y="561" width="86" height="42" rx="21" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="374" y="561" width="96" height="42" rx="21" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="484" y="561" width="96" height="42" rx="21" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <text fill="#DFFFEA" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="18" font-weight="700"><tspan x="198" y="588.816">25%</tspan></text>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="18" font-weight="700"><tspan x="299" y="588.816">50%</tspan></text>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="18" font-weight="700"><tspan x="392" y="588.816">100%</tspan></text>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="18" font-weight="700"><tspan x="504" y="588.816">150%</tspan></text>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="28" font-weight="700"><tspan x="136" y="657.188">Playing now</tspan></text>
+  <rect x="136" y="693" width="1008" height="72" rx="24" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)"/>
+  <circle cx="181" cy="729" r="18" fill="#FFB84D"/>
+  <text fill="#0B0D10" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="20" font-weight="700"><tspan x="172" y="735.27">S</tspan></text>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="23" font-weight="700"><tspan x="216" y="724.18">Spotify Daily Mix</tspan></text>
+  <text fill="#A7B0BA" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="16" font-weight="400"><tspan x="216" y="748.453">open.spotify.com · 58%</tspan></text>
+  <rect x="690" y="714" width="108" height="30" rx="15" fill="rgba(255,255,255,0.04)"/>
+  <circle cx="714" cy="729" r="5" fill="#1ED760"/>
+  <text fill="#A7B0BA" xml:space="preserve" style="white-space: pre" font-family="Arial, sans-serif" font-size="14" font-weight="400"><tspan x="727" y="733.18">Playing</tspan></text>
+  <rect x="825" y="719" width="196" height="14" rx="7" fill="rgba(255,255,255,0.08)"/>
+  <rect x="825" y="719" width="114" height="14" rx="7" fill="#1ED760"/>
+  <circle cx="942" cy="726" r="11" fill="white"/>
+</svg>

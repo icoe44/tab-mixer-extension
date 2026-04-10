@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Mixer",
+  "description": "Mute tabs fast and control per-tab volume from a compact audio mixer.",
+  "version": "0.1.0",
+  "permissions": [
+    "tabs",
+    "storage",
+    "offscreen",
+    "tabCapture"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Tab Mixer",
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "toggle-current-tab-mute": {
+      "suggested_key": {
+        "default": "Alt+Shift+M"
+      },
+      "description": "Toggle mute for the current tab"
+    },
+    "increase-current-tab-volume": {
+      "suggested_key": {
+        "default": "Alt+Shift+Up"
+      },
+      "description": "Increase current tab volume"
+    },
+    "decrease-current-tab-volume": {
+      "suggested_key": {
+        "default": "Alt+Shift+Down"
+      },
+      "description": "Decrease current tab volume"
+    }
+  }
+}
